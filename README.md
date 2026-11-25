@@ -54,6 +54,14 @@ I've worked on UAV hardware at **IIT Roorkee** and **Karman Drones**, collaborat
 <td><b><a href="https://github.com/Prateek-elec/ardupilot-flight-test-lab">ArduPilot Flight Test Lab</a></b> · Flight log in, tuned drone out (MATLAB)</td>
 <td><b><a href="https://github.com/Prateek-elec/matlab-ece-simulations">MATLAB ECE Simulations</a></b> · Diode physics course and 3D RF ray tracer</td>
 </tr>
+<tr>
+<td width="50%"><a href="https://github.com/Prateek-elec/ardupilot-log-doctor"><img src="https://raw.githubusercontent.com/Prateek-elec/ardupilot-log-doctor/main/docs/banner.png" alt="ArduPilot Log Doctor"/></a></td>
+<td width="50%"><a href="https://github.com/Prateek-elec/uart-to-can-gps-adapter"><img src="https://raw.githubusercontent.com/Prateek-elec/uart-to-can-gps-adapter/main/docs/banner.png" alt="UART to CAN GPS Adapter"/></a></td>
+</tr>
+<tr>
+<td><b><a href="https://github.com/Prateek-elec/ardupilot-log-doctor">ArduPilot Log Doctor</a></b> · Pass / warn / fail health check for flight logs (Python)</td>
+<td><b><a href="https://github.com/Prateek-elec/uart-to-can-gps-adapter">UART to CAN GPS Adapter</a></b> · STM32F103 + CAN, puts a serial GPS on the bus</td>
+</tr>
 </table>
 
 <details>
@@ -65,6 +73,9 @@ I've worked on UAV hardware at **IIT Roorkee** and **Karman Drones**, collaborat
 | [ESP32-C3 Battery Dev Board](https://github.com/Prateek-elec/esp-devboard-prateek) | USB-C, LiPo charging, 3.3 V rail, GPIO breakout. Gerbers included |
 | [Line & Maze Solver PCB](https://github.com/Prateek-elec/line-maze-solver-bot-pcb) | Arduino Nano + TB6612FNG carrier for competition robots |
 | [Gesture-Controlled Robot](https://github.com/Prateek-elec/hand-gesture-controlled-robot-espnow) | MPU6050 hand unit driving a robot over ESP-NOW |
+| [USB-C Li-ion Charger](https://github.com/Prateek-elec/usb-c-lipo-charger-pcb) | 1 A TP4056 charging with DW01A protection on 19 × 30 mm (PADS) |
+| [Drone Strobe Light](https://github.com/Prateek-elec/drone-strobe-light-pcb) | 5× WS2812B LED board for night flying, Gerbers ready |
+| [ADS-B Sky Monitor](https://github.com/Prateek-elec/adsb-sky-monitor) | Aircraft and satellite tracker for a Cube Orange+ ADS-B receiver (Python) |
 
 </details>
 
@@ -99,7 +110,7 @@ I've worked on UAV hardware at **IIT Roorkee** and **Karman Drones**, collaborat
 
 | Area | Tools and technologies |
 |---|---|
-| **PCB design** | ![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white) ![Altium](https://img.shields.io/badge/Altium-A5915F?style=flat-square&logo=altiumdesigner&logoColor=white) ![EasyEDA](https://img.shields.io/badge/EasyEDA-1677FF?style=flat-square) · 2- and 4-layer, impedance control, power integrity, DFM |
+| **PCB design** | ![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white) ![Altium](https://img.shields.io/badge/Altium-A5915F?style=flat-square&logo=altiumdesigner&logoColor=white) ![EasyEDA](https://img.shields.io/badge/EasyEDA-1677FF?style=flat-square) ![PADS](https://img.shields.io/badge/PADS%20Professional-0F4C81?style=flat-square) · 2- and 4-layer, impedance control, power integrity, DFM |
 | **Embedded** | ![STM32](https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white) ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white) ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![MATLAB](https://img.shields.io/badge/MATLAB-E16737?style=flat-square) |
 | **UAV systems** | ![ArduPilot](https://img.shields.io/badge/ArduPilot-0B8ED8?style=flat-square&logo=ardupilot&logoColor=white) ![Betaflight](https://img.shields.io/badge/Betaflight-F2A900?style=flat-square) ![MAVLink](https://img.shields.io/badge/MAVLink-0F172A?style=flat-square) · flight controllers, ESCs, GNSS / RTK, telemetry and RF links |
 | **Interfaces** | UART · SPI · I²C · CAN / DroneCAN · USB · RS-232 |
