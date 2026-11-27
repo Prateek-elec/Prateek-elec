@@ -62,6 +62,14 @@ I've worked on UAV hardware at **IIT Roorkee** and **Karman Drones**, collaborat
 <td><b><a href="https://github.com/Prateek-elec/ardupilot-log-doctor">ArduPilot Log Doctor</a></b> · Pass / warn / fail health check for flight logs (Python)</td>
 <td><b><a href="https://github.com/Prateek-elec/uart-to-can-gps-adapter">UART to CAN GPS Adapter</a></b> · STM32F103 + CAN, puts a serial GPS on the bus</td>
 </tr>
+<tr>
+<td width="50%"><a href="https://github.com/Prateek-elec/single-channel-bldc-esc"><img src="https://raw.githubusercontent.com/Prateek-elec/single-channel-bldc-esc/main/docs/banner.png" alt="Single-Channel BLDC ESC"/></a></td>
+<td width="50%"><a href="https://github.com/Prateek-elec/ip5310-power-bank-module"><img src="https://raw.githubusercontent.com/Prateek-elec/ip5310-power-bank-module/main/docs/banner.png" alt="IP5310 Power Bank Module"/></a></td>
+</tr>
+<tr>
+<td><b><a href="https://github.com/Prateek-elec/single-channel-bldc-esc">Single-Channel BLDC ESC</a></b> · STM32G431 + DRV8300, 12 MOSFETs, 4-layer</td>
+<td><b><a href="https://github.com/Prateek-elec/ip5310-power-bank-module">IP5310 Power Bank Module</a></b> · 1S charge, 5 V boost and 3.3 V on 30 × 30 mm</td>
+</tr>
 </table>
 
 <details>
