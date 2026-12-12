@@ -29,7 +29,7 @@ I've worked on UAV hardware at **IIT Roorkee** and **Karman Drones**, collaborat
 
 | | |
 |---|---|
-| 🎓 Studying | B.Tech, Electronics & Communication Engineering (2023 – 2027) |
+| 🎓 Studying | Electronics & Communication Engineering (2023 – 2027) |
 | 🛠️ EDA tools | KiCad · EasyEDA Pro · Siemens PADS Professional · Altium |
 | 📐 Board range | 2-layer hobby boards up to 14-layer BGA / DDR2 designs |
 | 🔌 MCUs | STM32 (F1, F4, G4, H7) · ESP32 / ESP32-C3 / ESP8285 · AT32 · Arduino |
