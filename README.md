@@ -46,54 +46,6 @@ I've worked on UAV hardware at **IIT Roorkee** and **Karman Drones**, collaborat
 
 <table>
 <tr>
-<td width="50%"><a href="https://github.com/Prateek-elec/PIXBIT"><img src="https://raw.githubusercontent.com/Prateek-elec/PIXBIT/main/docs/banner.png" alt="PIXBIT"/></a></td>
-<td width="50%"><a href="https://github.com/Prateek-elec/custom-flight-controller-pcb"><img src="https://raw.githubusercontent.com/Prateek-elec/custom-flight-controller-pcb/main/docs/banner.png" alt="STM32F405 Flight Controller"/></a></td>
-</tr>
-<tr>
-<td><b><a href="https://github.com/Prateek-elec/PIXBIT">PIXBIT</a></b> · Open-source ESP32 handheld console for STEM learning</td>
-<td><b><a href="https://github.com/Prateek-elec/custom-flight-controller-pcb">STM32F405 Flight Controller</a></b> · IMU, baro, OSD, blackbox, dual BECs</td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/Prateek-elec/esp32-drone-flight-controller"><img src="https://raw.githubusercontent.com/Prateek-elec/esp32-drone-flight-controller/main/docs/banner.png" alt="ESP32 Micro-Drone"/></a></td>
-<td width="50%"><a href="https://github.com/Prateek-elec/elrs-receiver-pcb"><img src="https://raw.githubusercontent.com/Prateek-elec/elrs-receiver-pcb/main/docs/banner.png" alt="DIY ExpressLRS Receiver"/></a></td>
-</tr>
-<tr>
-<td><b><a href="https://github.com/Prateek-elec/esp32-drone-flight-controller">ESP32 Micro-Drone</a></b> · The PCB is the airframe</td>
-<td><b><a href="https://github.com/Prateek-elec/elrs-receiver-pcb">ExpressLRS Receiver</a></b> · ESP8285 + SX1280, 2.4 GHz</td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/Prateek-elec/rc-plane-speedybee-wing405"><img src="https://raw.githubusercontent.com/Prateek-elec/rc-plane-speedybee-wing405/main/docs/banner.png" alt="Scratch-Built ArduPilot Plane"/></a></td>
-<td width="50%"><a href="https://github.com/Prateek-elec/pcbly-toolkit"><img src="https://raw.githubusercontent.com/Prateek-elec/pcbly-toolkit/main/docs/banner.png" alt="PCBly"/></a></td>
-</tr>
-<tr>
-<td><b><a href="https://github.com/Prateek-elec/rc-plane-speedybee-wing405">ArduPilot Plane</a></b> · Scratch-built, with real params and flight log</td>
-<td><b><a href="https://github.com/Prateek-elec/pcbly-toolkit">PCBly</a></b> · Desktop PCB calculator (Python)</td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/Prateek-elec/ardupilot-flight-test-lab"><img src="https://raw.githubusercontent.com/Prateek-elec/ardupilot-flight-test-lab/main/docs/banner.png" alt="ArduPilot Flight Test Lab"/></a></td>
-<td width="50%"><a href="https://github.com/Prateek-elec/matlab-ece-simulations"><img src="https://raw.githubusercontent.com/Prateek-elec/matlab-ece-simulations/main/docs/banner.png" alt="MATLAB ECE Simulations"/></a></td>
-</tr>
-<tr>
-<td><b><a href="https://github.com/Prateek-elec/ardupilot-flight-test-lab">ArduPilot Flight Test Lab</a></b> · Flight log in, tuned drone out (MATLAB)</td>
-<td><b><a href="https://github.com/Prateek-elec/matlab-ece-simulations">MATLAB ECE Simulations</a></b> · Diode physics course and 3D RF ray tracer</td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/Prateek-elec/ardupilot-log-doctor"><img src="https://raw.githubusercontent.com/Prateek-elec/ardupilot-log-doctor/main/docs/banner.png" alt="ArduPilot Log Doctor"/></a></td>
-<td width="50%"><a href="https://github.com/Prateek-elec/uart-to-can-gps-adapter"><img src="https://raw.githubusercontent.com/Prateek-elec/uart-to-can-gps-adapter/main/docs/banner.png" alt="UART to CAN GPS Adapter"/></a></td>
-</tr>
-<tr>
-<td><b><a href="https://github.com/Prateek-elec/ardupilot-log-doctor">ArduPilot Log Doctor</a></b> · Pass / warn / fail health check for flight logs (Python)</td>
-<td><b><a href="https://github.com/Prateek-elec/uart-to-can-gps-adapter">UART to CAN GPS Adapter</a></b> · STM32F103 + CAN, puts a serial GPS on the bus</td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/Prateek-elec/single-channel-bldc-esc"><img src="https://raw.githubusercontent.com/Prateek-elec/single-channel-bldc-esc/main/docs/banner.png" alt="Single-Channel BLDC ESC"/></a></td>
-<td width="50%"><a href="https://github.com/Prateek-elec/ip5310-power-bank-module"><img src="https://raw.githubusercontent.com/Prateek-elec/ip5310-power-bank-module/main/docs/banner.png" alt="IP5310 Power Bank Module"/></a></td>
-</tr>
-<tr>
-<td><b><a href="https://github.com/Prateek-elec/single-channel-bldc-esc">Single-Channel BLDC ESC</a></b> · STM32G431 + DRV8300, 12 MOSFETs, 4-layer</td>
-<td><b><a href="https://github.com/Prateek-elec/ip5310-power-bank-module">IP5310 Power Bank Module</a></b> · 1S charge, 5 V boost and 3.3 V on 30 × 30 mm</td>
-</tr>
-<tr>
 <td width="50%"><a href="https://github.com/Prateek-elec/fpga-ddr2-sodimm-board"><img src="https://raw.githubusercontent.com/Prateek-elec/fpga-ddr2-sodimm-board/main/docs/banner.png" alt="FPGA + Dual DDR2 SO-DIMM Board"/></a></td>
 <td width="50%"><a href="https://github.com/Prateek-elec/zed-f9p-rtk-gps-module"><img src="https://raw.githubusercontent.com/Prateek-elec/zed-f9p-rtk-gps-module/main/docs/banner.png" alt="ZED-F9P RTK GPS Module"/></a></td>
 </tr>
@@ -104,6 +56,46 @@ I've worked on UAV hardware at **IIT Roorkee** and **Karman Drones**, collaborat
 <tr>
 <td colspan="2" align="center"><a href="https://github.com/Prateek-elec/pads-professional-pcb-layouts"><img src="https://raw.githubusercontent.com/Prateek-elec/pads-professional-pcb-layouts/main/docs/banner.png" alt="PADS Professional PCB Layouts" width="50%"/></a><br/><b><a href="https://github.com/Prateek-elec/pads-professional-pcb-layouts">PADS Professional PCB Layouts</a></b> · 17 boards, 2–6 layers, 3,700+ parts placed and routed</td>
 </tr>
+<tr>
+<td width="50%"><a href="https://github.com/Prateek-elec/portable-media-player-fm-radio-pcb"><img src="https://raw.githubusercontent.com/Prateek-elec/portable-media-player-fm-radio-pcb/main/docs/banner.png" alt="6-Layer Media Player + FM Radio"/></a></td>
+<td width="50%"><a href="https://github.com/Prateek-elec/power-driver-interface-pcb"><img src="https://raw.githubusercontent.com/Prateek-elec/power-driver-interface-pcb/main/docs/banner.png" alt="Power Driver Interface"/></a></td>
+</tr>
+<tr>
+<td><b><a href="https://github.com/Prateek-elec/portable-media-player-fm-radio-pcb">6-Layer Media Player + FM Radio</a></b> · 81-ball BGA, 284 parts on 109 × 60 mm (PADS)</td>
+<td><b><a href="https://github.com/Prateek-elec/power-driver-interface-pcb">Power Driver Interface</a></b> · 649 parts, 406 nets, high-current 4-layer (PADS)</td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/Prateek-elec/single-channel-bldc-esc"><img src="https://raw.githubusercontent.com/Prateek-elec/single-channel-bldc-esc/main/docs/banner.png" alt="Single-Channel BLDC ESC"/></a></td>
+<td width="50%"><a href="https://github.com/Prateek-elec/custom-flight-controller-pcb"><img src="https://raw.githubusercontent.com/Prateek-elec/custom-flight-controller-pcb/main/docs/banner.png" alt="STM32F405 Flight Controller"/></a></td>
+</tr>
+<tr>
+<td><b><a href="https://github.com/Prateek-elec/single-channel-bldc-esc">Single-Channel BLDC ESC</a></b> · STM32G431 + DRV8300, 12 MOSFETs, 4-layer</td>
+<td><b><a href="https://github.com/Prateek-elec/custom-flight-controller-pcb">STM32F405 Flight Controller</a></b> · IMU, baro, OSD, blackbox, dual BECs</td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/Prateek-elec/ardupilot-log-doctor"><img src="https://raw.githubusercontent.com/Prateek-elec/ardupilot-log-doctor/main/docs/banner.png" alt="ArduPilot Log Doctor"/></a></td>
+<td width="50%"><a href="https://github.com/Prateek-elec/ardupilot-flight-test-lab"><img src="https://raw.githubusercontent.com/Prateek-elec/ardupilot-flight-test-lab/main/docs/banner.png" alt="ArduPilot Flight Test Lab"/></a></td>
+</tr>
+<tr>
+<td><b><a href="https://github.com/Prateek-elec/ardupilot-log-doctor">ArduPilot Log Doctor</a></b> · Pass / warn / fail health check for flight logs (Python)</td>
+<td><b><a href="https://github.com/Prateek-elec/ardupilot-flight-test-lab">ArduPilot Flight Test Lab</a></b> · Flight log in, tuned drone out (MATLAB)</td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/Prateek-elec/elrs-receiver-pcb"><img src="https://raw.githubusercontent.com/Prateek-elec/elrs-receiver-pcb/main/docs/banner.png" alt="DIY ExpressLRS Receiver"/></a></td>
+<td width="50%"><a href="https://github.com/Prateek-elec/PIXBIT"><img src="https://raw.githubusercontent.com/Prateek-elec/PIXBIT/main/docs/banner.png" alt="PIXBIT"/></a></td>
+</tr>
+<tr>
+<td><b><a href="https://github.com/Prateek-elec/elrs-receiver-pcb">ExpressLRS Receiver</a></b> · ESP8285 + SX1280, 2.4 GHz</td>
+<td><b><a href="https://github.com/Prateek-elec/PIXBIT">PIXBIT</a></b> · Open-source ESP32 handheld console for STEM learning</td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/Prateek-elec/uart-to-can-gps-adapter"><img src="https://raw.githubusercontent.com/Prateek-elec/uart-to-can-gps-adapter/main/docs/banner.png" alt="UART to CAN GPS Adapter"/></a></td>
+<td width="50%"><a href="https://github.com/Prateek-elec/esp32-drone-flight-controller"><img src="https://raw.githubusercontent.com/Prateek-elec/esp32-drone-flight-controller/main/docs/banner.png" alt="ESP32 Micro-Drone"/></a></td>
+</tr>
+<tr>
+<td><b><a href="https://github.com/Prateek-elec/uart-to-can-gps-adapter">UART to CAN GPS Adapter</a></b> · STM32F103 + CAN, puts a serial GPS on the bus</td>
+<td><b><a href="https://github.com/Prateek-elec/esp32-drone-flight-controller">ESP32 Micro-Drone</a></b> · The PCB is the airframe</td>
+</tr>
 </table>
 
 <details>
@@ -112,6 +104,10 @@ I've worked on UAV hardware at **IIT Roorkee** and **Karman Drones**, collaborat
 
 | Project | Description |
 |---|---|
+| [Scratch-Built ArduPilot Plane](https://github.com/Prateek-elec/rc-plane-speedybee-wing405) | SpeedyBee F405 Wing on ArduPlane, with real params and flight log |
+| [PCBly](https://github.com/Prateek-elec/pcbly-toolkit) | Desktop PCB calculator: IPC-2221 trace width, vias, impedance (Python) |
+| [IP5310 Power Bank Module](https://github.com/Prateek-elec/ip5310-power-bank-module) | 1S charge, 5 V boost and 3.3 V on 30 × 30 mm |
+| [MATLAB ECE Simulations](https://github.com/Prateek-elec/matlab-ece-simulations) | Diode physics course and 3D RF ray tracer |
 | [ESP32-C3 Battery Dev Board](https://github.com/Prateek-elec/esp-devboard-prateek) | USB-C, LiPo charging, 3.3 V rail, GPIO breakout. Gerbers included |
 | [Line & Maze Solver PCB](https://github.com/Prateek-elec/line-maze-solver-bot-pcb) | Arduino Nano + TB6612FNG carrier for competition robots |
 | [Gesture-Controlled Robot](https://github.com/Prateek-elec/hand-gesture-controlled-robot-espnow) | MPU6050 hand unit driving a robot over ESP-NOW |
