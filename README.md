@@ -156,6 +156,22 @@ I've worked on UAV hardware at **IIT Roorkee** and **Karman Drones**, collaborat
 | **Power** | Buck · boost · LDO · LiPo charging · multi-rail BECs |
 | **Lab** | Oscilloscope · logic analyzer · bench supply · SMD rework |
 
+### Find my work by topic
+
+| Looking for | Repos |
+|---|---|
+| **Drone flight controller PCB** (STM32F405, ESP32, Betaflight, ArduPilot) | [custom-flight-controller-pcb](https://github.com/Prateek-elec/custom-flight-controller-pcb) · [esp32-drone-flight-controller](https://github.com/Prateek-elec/esp32-drone-flight-controller) |
+| **Brushless ESC / BLDC motor controller** (STM32G431, DRV8300, AM32) | [single-channel-bldc-esc](https://github.com/Prateek-elec/single-channel-bldc-esc) |
+| **RTK GPS, GNSS, DroneCAN** (u-blox ZED-F9P, CAN GPS, Pixhawk) | [zed-f9p-rtk-gps-module](https://github.com/Prateek-elec/zed-f9p-rtk-gps-module) · [uart-to-can-gps-adapter](https://github.com/Prateek-elec/uart-to-can-gps-adapter) |
+| **ExpressLRS / ELRS receiver** (SX1280, ESP8285, CRSF) | [elrs-receiver-pcb](https://github.com/Prateek-elec/elrs-receiver-pcb) |
+| **ArduPilot log analysis, PID tuning, system ID** | [ardupilot-log-doctor](https://github.com/Prateek-elec/ardupilot-log-doctor) · [ardupilot-flight-test-lab](https://github.com/Prateek-elec/ardupilot-flight-test-lab) · [rc-plane-speedybee-wing405](https://github.com/Prateek-elec/rc-plane-speedybee-wing405) |
+| **High-speed PCB: FPGA, DDR2, BGA fan-out, 14-layer** | [fpga-ddr2-sodimm-board](https://github.com/Prateek-elec/fpga-ddr2-sodimm-board) |
+| **PADS Professional layout examples** (2-6 layer, project files) | [pads-professional-pcb-layouts](https://github.com/Prateek-elec/pads-professional-pcb-layouts) · [portable media player](https://github.com/Prateek-elec/portable-media-player-fm-radio-pcb) · [power driver](https://github.com/Prateek-elec/power-driver-interface-pcb) · [thermocouple logger](https://github.com/Prateek-elec/16ch-thermocouple-logger-pcb) · [wireless mic mixer](https://github.com/Prateek-elec/wireless-mic-receiver-mixer-pcb) · [4-20 mA pulse DAQ](https://github.com/Prateek-elec/pulse-acquisition-controller-4-layer-pcb) |
+| **Battery and power: USB-C LiPo charger, power bank** (TP4056, IP5310) | [usb-c-lipo-charger-pcb](https://github.com/Prateek-elec/usb-c-lipo-charger-pcb) · [ip5310-power-bank-module](https://github.com/Prateek-elec/ip5310-power-bank-module) |
+| **ESP32 boards and projects** (ESP32-C3 dev board, game console, ESP-NOW) | [esp-devboard-prateek](https://github.com/Prateek-elec/esp-devboard-prateek) · [PIXBIT](https://github.com/Prateek-elec/PIXBIT) · [hand-gesture-controlled-robot-espnow](https://github.com/Prateek-elec/hand-gesture-controlled-robot-espnow) |
+| **Robotics and student projects** (line follower, maze solver) | [line-maze-solver-bot-pcb](https://github.com/Prateek-elec/line-maze-solver-bot-pcb) · [drone-strobe-light-pcb](https://github.com/Prateek-elec/drone-strobe-light-pcb) |
+| **Tools: PCB calculator, ADS-B tracker, MATLAB sims** | [pcbly-toolkit](https://github.com/Prateek-elec/pcbly-toolkit) · [adsb-sky-monitor](https://github.com/Prateek-elec/adsb-sky-monitor) · [matlab-ece-simulations](https://github.com/Prateek-elec/matlab-ece-simulations) |
+
 ### GitHub activity
 
 <div align="center">
