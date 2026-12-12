@@ -98,6 +98,9 @@ I've worked on UAV hardware at **IIT Roorkee** and **Karman Drones**, collaborat
 <td><b><a href="https://github.com/Prateek-elec/fpga-ddr2-sodimm-board">FPGA + Dual DDR2 SO-DIMM</a></b> · 14-layer, 780-ball BGA, two 64-bit DDR2 channels (PADS)</td>
 <td><b><a href="https://github.com/Prateek-elec/zed-f9p-rtk-gps-module">ZED-F9P RTK GPS Module</a></b> · Centimetre-level RTK GNSS + compass, 60 mm round</td>
 </tr>
+<tr>
+<td colspan="2" align="center"><a href="https://github.com/Prateek-elec/pads-professional-pcb-layouts"><img src="https://raw.githubusercontent.com/Prateek-elec/pads-professional-pcb-layouts/main/docs/banner.png" alt="PADS Professional PCB Layouts" width="50%"/></a><br/><b><a href="https://github.com/Prateek-elec/pads-professional-pcb-layouts">PADS Professional PCB Layouts</a></b> · 17 boards, 2–6 layers, 3,700+ parts placed and routed</td>
+</tr>
 </table>
 
 <details>
