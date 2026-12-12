@@ -7,6 +7,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Prateek%20Sarkar-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prateek-sarkar-0b3bb62ba/)
 [![Email](https://img.shields.io/badge/Email-prateeksarkar07%40gmail.com-0E7490?style=flat-square&logo=gmail&logoColor=white)](mailto:prateeksarkar07@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-prateek__sarkar-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/prateek__sarkar)
+[![Freelance](https://img.shields.io/badge/available%20for-freelance%20PCB%20design-F59E0B?style=flat-square)](mailto:prateeksarkar07@gmail.com?subject=Freelance%20PCB%20design)
 ![Open to](https://img.shields.io/badge/open%20to-internships%20%C2%B7%20collaborations-22C55E?style=flat-square)
 
 </div>
@@ -16,6 +17,8 @@
 I'm an Electronics & Communication Engineering student (2023 – 2027) who designs hardware that flies. I take boards from schematic and layout through fabrication, bring-up and field testing: flight controllers, UAV avionics, RF receivers, GNSS modules, motor drivers, power systems and development boards. I also write the software that tests that hardware, from flight-log analysis to system identification and controller tuning.
 
 I've worked on UAV hardware at **IIT Roorkee** and **Karman Drones**, collaborated with the **Border Security Force** on UAV and robotics systems, and trained **200+ students** in robotics and embedded systems.
+
+**💼 Available for freelance.** I take on PCB design and layout work: schematic capture, 2- to 14-layer layout (BGA, DDR, high-current, mixed-signal), design review, DFM and Gerber/BOM preparation, in KiCad, EasyEDA Pro, PADS Professional or Altium. Also drone hardware: flight controllers, ESCs, GPS/CAN modules and ArduPilot tuning. [Email me](mailto:prateeksarkar07@gmail.com?subject=Freelance%20PCB%20design) or message me on [LinkedIn](https://www.linkedin.com/in/prateek-sarkar-0b3bb62ba/).
 
 **What I work on**
 
@@ -35,7 +38,7 @@ I've worked on UAV hardware at **IIT Roorkee** and **Karman Drones**, collaborat
 | 🔌 MCUs | STM32 (F1, F4, G4, H7) · ESP32 / ESP32-C3 / ESP8285 · AT32 · Arduino |
 | ✈️ Autopilots | ArduPilot · Betaflight · AM32 ESC firmware |
 | 💬 Ask me about | PCB layout, flight controllers, ESC design, flight-log debugging |
-| 🤝 Open to | Internships and hardware collaborations |
+| 🤝 Open to | **Freelance PCB design and layout**, internships and hardware collaborations |
 
 ---
 
