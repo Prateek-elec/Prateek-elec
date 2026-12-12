@@ -9,6 +9,18 @@
 [![Instagram](https://img.shields.io/badge/Instagram-prateek__sarkar-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/prateek__sarkar)
 [![Freelance](https://img.shields.io/badge/available%20for-freelance%20PCB%20design-F59E0B?style=flat-square)](mailto:prateeksarkar07@gmail.com?subject=Freelance%20PCB%20design)
 ![Open to](https://img.shields.io/badge/open%20to-internships%20%C2%B7%20collaborations-22C55E?style=flat-square)
+<br/>
+
+[![Hire me for a PCB](https://img.shields.io/badge/Hire%20me%20for%20a%20PCB-22C55E?style=for-the-badge&logo=kicad&logoColor=white)](mailto:prateeksarkar07@gmail.com?subject=Freelance%20PCB%20design)
+
+<table>
+<tr>
+<td align="center" width="25%"><h2>14</h2><sub>layers, max stackup</sub></td>
+<td align="center" width="25%"><h2>780</h2><sub>ball BGA fanned out</sub></td>
+<td align="center" width="25%"><h2>17</h2><sub>client boards in PADS</sub></td>
+<td align="center" width="25%"><h2>3,700+</h2><sub>parts placed and routed</sub></td>
+</tr>
+</table>
 
 </div>
 
@@ -117,6 +129,23 @@ I've worked on UAV hardware at **IIT Roorkee** and **Karman Drones**, collaborat
 
 </details>
 
+### What I can do for you
+
+| | |
+|---|---|
+| 🧩 **PCB layout** | Placement and routing from your schematic, 2 to 14 layers, with stackup, impedance and DRC handled |
+| ⚡ **High-speed & BGA** | DDR memory, length matching, BGA fan-out and controlled-impedance routing |
+| 🚁 **Drone & robotics hardware** | Flight controllers, ESCs, GPS / RTK, radio receivers, power distribution and CAN |
+| 🔋 **Power & battery** | Li-ion charging and protection, buck / boost regulators and high-current boards |
+| 📦 **Fab-ready output** | Gerbers, drill, BOM and pick-and-place files for JLCPCB, PCBWay and others |
+| 🛠️ **Schematic to prototype** | Part selection, schematic capture and bring-up support for STM32 and ESP32 designs |
+
+<div align="center">
+
+[![Hire me for a PCB](https://img.shields.io/badge/Hire%20me%20for%20a%20PCB-22C55E?style=for-the-badge&logo=kicad&logoColor=white)](mailto:prateeksarkar07@gmail.com?subject=Freelance%20PCB%20design)
+
+</div>
+
 ### Currently building
 
 | | Status |
@@ -185,7 +214,9 @@ I've worked on UAV hardware at **IIT Roorkee** and **Karman Drones**, collaborat
 
 <div align="center">
 
-**Building something that flies? Let's talk.**
+**Have a board to design? Send me your schematic or idea and I'll reply with a plan and a quote.**
+
+[![Hire me for a PCB](https://img.shields.io/badge/Hire%20me%20for%20a%20PCB-22C55E?style=for-the-badge&logo=kicad&logoColor=white)](mailto:prateeksarkar07@gmail.com?subject=Freelance%20PCB%20design)
 
 [![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prateek-sarkar-0b3bb62ba/)
 [![Email](https://img.shields.io/badge/Send%20an%20email-0E7490?style=for-the-badge&logo=gmail&logoColor=white)](mailto:prateeksarkar07@gmail.com)
