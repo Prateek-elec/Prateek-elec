@@ -13,9 +13,29 @@
 
 ### About
 
-I'm an Electronics & Communication Engineering student (2023 – 2027) who designs hardware that flies. I take boards from schematic and layout through fabrication, bring-up and field testing: flight controllers, UAV avionics, RF receivers, power systems and development boards.
+I'm an Electronics & Communication Engineering student (2023 – 2027) who designs hardware that flies. I take boards from schematic and layout through fabrication, bring-up and field testing: flight controllers, UAV avionics, RF receivers, GNSS modules, motor drivers, power systems and development boards. I also write the software that tests that hardware, from flight-log analysis to system identification and controller tuning.
 
 I've worked on UAV hardware at **IIT Roorkee** and **Karman Drones**, collaborated with the **Border Security Force** on UAV and robotics systems, and trained **200+ students** in robotics and embedded systems.
+
+**What I work on**
+
+- 🛩️ **Flight hardware:** STM32 and ESP32 flight controllers, ExpressLRS receivers, RTK GPS + compass modules, UART-to-CAN adapters, strobe lights.
+- ⚡ **Motor and power electronics:** brushless ESCs (gate drivers, MOSFET bridges, back-EMF and current sensing), LiPo chargers, power-bank modules, buck / boost / LDO rails.
+- 🧠 **High-speed boards:** a 14-layer FPGA board with a 780-ball BGA and two 64-bit DDR2 SO-DIMM channels, with VTT termination and length-tuned byte lanes.
+- 🧪 **Flight-test tools:** [ArduPilot Log Doctor](https://github.com/Prateek-elec/ardupilot-log-doctor) (Python log health check) and [Flight Test Lab](https://github.com/Prateek-elec/ardupilot-flight-test-lab) (MATLAB system ID, LQR-designed PID tunes, SITL and HIL).
+- 🎓 **Teaching:** open hardware for learning, like the [PIXBIT](https://github.com/Prateek-elec/PIXBIT) handheld console and robotics workshops.
+
+**Quick facts**
+
+| | |
+|---|---|
+| 🎓 Studying | B.Tech, Electronics & Communication Engineering (2023 – 2027) |
+| 🛠️ EDA tools | KiCad · EasyEDA Pro · Siemens PADS Professional · Altium |
+| 📐 Board range | 2-layer hobby boards up to 14-layer BGA / DDR2 designs |
+| 🔌 MCUs | STM32 (F1, F4, G4, H7) · ESP32 / ESP32-C3 / ESP8285 · AT32 · Arduino |
+| ✈️ Autopilots | ArduPilot · Betaflight · AM32 ESC firmware |
+| 💬 Ask me about | PCB layout, flight controllers, ESC design, flight-log debugging |
+| 🤝 Open to | Internships and hardware collaborations |
 
 ---
 
@@ -126,7 +146,7 @@ I've worked on UAV hardware at **IIT Roorkee** and **Karman Drones**, collaborat
 
 | Area | Tools and technologies |
 |---|---|
-| **PCB design** | ![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white) ![Altium](https://img.shields.io/badge/Altium-A5915F?style=flat-square&logo=altiumdesigner&logoColor=white) ![EasyEDA](https://img.shields.io/badge/EasyEDA-1677FF?style=flat-square) ![PADS](https://img.shields.io/badge/PADS%20Professional-0F4C81?style=flat-square) · 2- and 4-layer, impedance control, power integrity, DFM |
+| **PCB design** | ![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white) ![Altium](https://img.shields.io/badge/Altium-A5915F?style=flat-square&logo=altiumdesigner&logoColor=white) ![EasyEDA](https://img.shields.io/badge/EasyEDA-1677FF?style=flat-square) ![PADS](https://img.shields.io/badge/PADS%20Professional-0F4C81?style=flat-square) · 2- to 14-layer, BGA fan-out, DDR2 routing, impedance control, power integrity, DFM |
 | **Embedded** | ![STM32](https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white) ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white) ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![MATLAB](https://img.shields.io/badge/MATLAB-E16737?style=flat-square) |
 | **UAV systems** | ![ArduPilot](https://img.shields.io/badge/ArduPilot-0B8ED8?style=flat-square&logo=ardupilot&logoColor=white) ![Betaflight](https://img.shields.io/badge/Betaflight-F2A900?style=flat-square) ![MAVLink](https://img.shields.io/badge/MAVLink-0F172A?style=flat-square) · flight controllers, ESCs, GNSS / RTK, telemetry and RF links |
 | **Interfaces** | UART · SPI · I²C · CAN / DroneCAN · USB · RS-232 |
