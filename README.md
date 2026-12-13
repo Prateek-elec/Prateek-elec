@@ -7,11 +7,9 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Prateek%20Sarkar-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prateek-sarkar-0b3bb62ba/)
 [![Email](https://img.shields.io/badge/Email-prateeksarkar07%40gmail.com-0E7490?style=flat-square&logo=gmail&logoColor=white)](mailto:prateeksarkar07@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-prateek__sarkar-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/prateek__sarkar)
-[![Freelance](https://img.shields.io/badge/available%20for-freelance%20PCB%20design-F59E0B?style=flat-square)](mailto:prateeksarkar07@gmail.com?subject=Freelance%20PCB%20design)
+[![Freelance](https://img.shields.io/badge/freelance-PCB%20designer-F59E0B?style=flat-square)](mailto:prateeksarkar07@gmail.com?subject=Freelance%20PCB%20design)
 ![Open to](https://img.shields.io/badge/open%20to-internships%20%C2%B7%20collaborations-22C55E?style=flat-square)
 <br/>
-
-[![Hire me for a PCB](https://img.shields.io/badge/Hire%20me%20for%20a%20PCB-22C55E?style=for-the-badge&logo=kicad&logoColor=white)](mailto:prateeksarkar07@gmail.com?subject=Freelance%20PCB%20design)
 
 <table>
 <tr>
@@ -30,7 +28,7 @@ I'm an Electronics & Communication Engineering student (2023 – 2027) who desig
 
 I've worked on UAV hardware at **IIT Roorkee** and **Karman Drones**, collaborated with the **Border Security Force** on UAV and robotics systems, and trained **200+ students** in robotics and embedded systems.
 
-**💼 Available for freelance.** I take on PCB design and layout work: schematic capture, 2- to 14-layer layout (BGA, DDR, high-current, mixed-signal), design review, DFM and Gerber/BOM preparation, in KiCad, EasyEDA Pro, PADS Professional or Altium. Also drone hardware: flight controllers, ESCs, GPS/CAN modules and ArduPilot tuning. [Email me](mailto:prateeksarkar07@gmail.com?subject=Freelance%20PCB%20design) or message me on [LinkedIn](https://www.linkedin.com/in/prateek-sarkar-0b3bb62ba/).
+**💼 I'm a freelance PCB designer.** I take on PCB design and layout work: schematic capture, 2- to 14-layer layout (BGA, DDR, high-current, mixed-signal), design review, DFM and Gerber/BOM preparation, in KiCad, EasyEDA Pro, PADS Professional or Altium. Also drone hardware: flight controllers, ESCs, GPS/CAN modules and ArduPilot tuning. [Email me](mailto:prateeksarkar07@gmail.com?subject=Freelance%20PCB%20design) or message me on [LinkedIn](https://www.linkedin.com/in/prateek-sarkar-0b3bb62ba/).
 
 **What I work on**
 
@@ -140,11 +138,6 @@ I've worked on UAV hardware at **IIT Roorkee** and **Karman Drones**, collaborat
 | 📦 **Fab-ready output** | Gerbers, drill, BOM and pick-and-place files for JLCPCB, PCBWay and others |
 | 🧩 **PCB layout** | 2 to 14 layers, with stackup, impedance and DRC handled, plus bring-up support for STM32 and ESP32 boards |
 
-<div align="center">
-
-[![Hire me for a PCB](https://img.shields.io/badge/Hire%20me%20for%20a%20PCB-22C55E?style=for-the-badge&logo=kicad&logoColor=white)](mailto:prateeksarkar07@gmail.com?subject=Freelance%20PCB%20design)
-
-</div>
 
 ### Currently building
 
@@ -214,9 +207,8 @@ I've worked on UAV hardware at **IIT Roorkee** and **Karman Drones**, collaborat
 
 <div align="center">
 
-**Have an idea or a problem to solve? Tell me what you need, and I'll turn it into a working board. I'll reply with a plan and a quote.**
+**I work as a freelance PCB designer. Have an idea or a problem to solve? Tell me what you need, and I'll turn it into a working board.**
 
-[![Hire me for a PCB](https://img.shields.io/badge/Hire%20me%20for%20a%20PCB-22C55E?style=for-the-badge&logo=kicad&logoColor=white)](mailto:prateeksarkar07@gmail.com?subject=Freelance%20PCB%20design)
 
 [![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prateek-sarkar-0b3bb62ba/)
 [![Email](https://img.shields.io/badge/Send%20an%20email-0E7490?style=for-the-badge&logo=gmail&logoColor=white)](mailto:prateeksarkar07@gmail.com)
