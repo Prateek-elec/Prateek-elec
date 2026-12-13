@@ -133,12 +133,12 @@ I've worked on UAV hardware at **IIT Roorkee** and **Karman Drones**, collaborat
 
 | | |
 |---|---|
-| 🧩 **PCB layout** | Placement and routing from your schematic, 2 to 14 layers, with stackup, impedance and DRC handled |
+| 💡 **Idea to finished board** | Tell me your idea or the problem you need solved. I design the circuit, pick the parts, lay out the PCB and deliver a board ready to build |
 | ⚡ **High-speed & BGA** | DDR memory, length matching, BGA fan-out and controlled-impedance routing |
 | 🚁 **Drone & robotics hardware** | Flight controllers, ESCs, GPS / RTK, radio receivers, power distribution and CAN |
 | 🔋 **Power & battery** | Li-ion charging and protection, buck / boost regulators and high-current boards |
 | 📦 **Fab-ready output** | Gerbers, drill, BOM and pick-and-place files for JLCPCB, PCBWay and others |
-| 🛠️ **Schematic to prototype** | Part selection, schematic capture and bring-up support for STM32 and ESP32 designs |
+| 🧩 **PCB layout** | 2 to 14 layers, with stackup, impedance and DRC handled, plus bring-up support for STM32 and ESP32 boards |
 
 <div align="center">
 
@@ -214,7 +214,7 @@ I've worked on UAV hardware at **IIT Roorkee** and **Karman Drones**, collaborat
 
 <div align="center">
 
-**Have a board to design? Send me your schematic or idea and I'll reply with a plan and a quote.**
+**Have an idea or a problem to solve? Tell me what you need, and I'll turn it into a working board. I'll reply with a plan and a quote.**
 
 [![Hire me for a PCB](https://img.shields.io/badge/Hire%20me%20for%20a%20PCB-22C55E?style=for-the-badge&logo=kicad&logoColor=white)](mailto:prateeksarkar07@gmail.com?subject=Freelance%20PCB%20design)
 
