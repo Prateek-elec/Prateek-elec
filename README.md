@@ -199,7 +199,6 @@ I've worked on UAV hardware at **IIT Roorkee** and **Karman Drones**, collaborat
 
 <img src="https://streak-stats.demolab.com/?user=Prateek-elec&theme=tokyonight&hide_border=true&background=0F172A&ring=22D3EE&fire=F59E0B&currStreakLabel=22D3EE" alt="GitHub streak" height="165"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Prateek-elec&bg_color=0F172A&color=22D3EE&line=F59E0B&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20activity" alt="Contribution activity" width="100%"/>
 
 </div>
 
