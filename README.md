@@ -1,10 +1,10 @@
 <!-- Prateek Sarkar · GitHub profile README -->
 
-<img src="assets/banner.png" alt="Prateek Sarkar: freelance PCB designer for drones, robotics and embedded products" width="100%"/>
+<img src="assets/profile-banner.png" alt="Prateek Sarkar: freelance PCB designer for drones, robotics and embedded products" width="100%"/>
 
 ### I design PCBs for drones, robots and embedded products
 
-Tell me your idea or the problem you need solved. I design the circuit, choose the parts, lay out the board and prepare the files your manufacturer needs. I'm a freelance PCB designer based in India, working remotely with clients worldwide.
+Tell me your idea or the problem you need solved. I design the circuit, choose the parts, lay out the board and prepare the files your manufacturer needs. I'm a freelance PCB designer based in India and available for remote work worldwide.
 
 [![Email](https://img.shields.io/badge/Email-prateeksarkar07%40gmail.com-0E7490?style=flat-square&logo=gmail&logoColor=white)](mailto:prateeksarkar07@gmail.com?subject=PCB%20project)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Prateek%20Sarkar-0A66C2?style=flat-square)](https://www.linkedin.com/in/prateek-sarkar-0b3bb62ba/)
@@ -32,7 +32,7 @@ Tell me your idea or the problem you need solved. I design the circuit, choose t
 
 **Tools:** KiCad · Altium · PADS Professional · EasyEDA Pro · STM32 · ESP32 · ArduPilot · Python · MATLAB
 
-**Your design stays private.** I'm happy to sign an NDA. The client boards shown here are published with their owners' permission.
+**Your design stays private.** I'm happy to sign an NDA. The 17 client boards in my PADS collection are published with their owners' permission, and the FPGA board shows layout images only.
 
 ### Selected work
 
