@@ -36,6 +36,10 @@ Tell me your idea or the problem you need solved. I design the circuit, choose t
 
 ### Selected work
 
+<a href="https://prateek-elec.github.io/will-it-hover/"><img src="https://raw.githubusercontent.com/Prateek-elec/will-it-hover/main/docs/assets/hero.webp" alt="Will It Hover: drones in 3D coming apart and going back together" width="100%"/></a>
+
+**New: [Will It Hover?](https://github.com/Prateek-elec/will-it-hover)** Pick drone parts in 3D and see if they will hover before you buy. Free, in your browser. **[Try it](https://prateek-elec.github.io/will-it-hover/#make)**
+
 <table>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/Prateek-elec/custom-flight-controller-pcb"><img src="https://raw.githubusercontent.com/Prateek-elec/custom-flight-controller-pcb/main/docs/banner.png" alt="STM32F405 Flight Controller"/></a><br/><b><a href="https://github.com/Prateek-elec/custom-flight-controller-pcb">STM32F405 Flight Controller</a></b><br/>Drone flight controller with IMU, barometer, OSD, blackbox and dual BECs (KiCad)</td>
@@ -56,7 +60,7 @@ See also: **[17 client board layouts in PADS Professional](https://github.com/Pr
 | Topic | Projects |
 |---|---|
 | **Drone electronics** | [ZED-F9P RTK GPS module](https://github.com/Prateek-elec/zed-f9p-rtk-gps-module) · [ExpressLRS receiver](https://github.com/Prateek-elec/elrs-receiver-pcb) · [UART to CAN GPS adapter](https://github.com/Prateek-elec/uart-to-can-gps-adapter) · [ESP32 micro-drone](https://github.com/Prateek-elec/esp32-drone-flight-controller) · [Strobe light](https://github.com/Prateek-elec/drone-strobe-light-pcb) |
-| **Flight testing** | [ArduPilot Flight Test Lab (MATLAB)](https://github.com/Prateek-elec/ardupilot-flight-test-lab) · [Scratch-built ArduPilot plane](https://github.com/Prateek-elec/rc-plane-speedybee-wing405) · [ADS-B Sky Monitor](https://github.com/Prateek-elec/adsb-sky-monitor) |
+| **Flight testing and planning** | [Will It Hover drone builder](https://github.com/Prateek-elec/will-it-hover) · [ArduPilot Flight Test Lab (MATLAB)](https://github.com/Prateek-elec/ardupilot-flight-test-lab) · [Scratch-built ArduPilot plane](https://github.com/Prateek-elec/rc-plane-speedybee-wing405) · [ADS-B Sky Monitor](https://github.com/Prateek-elec/adsb-sky-monitor) |
 | **Multilayer client layouts (PADS)** | [6-layer media player](https://github.com/Prateek-elec/portable-media-player-fm-radio-pcb) · [Power driver](https://github.com/Prateek-elec/power-driver-interface-pcb) · [Thermocouple logger](https://github.com/Prateek-elec/16ch-thermocouple-logger-pcb) · [Wireless mic mixer](https://github.com/Prateek-elec/wireless-mic-receiver-mixer-pcb) · [4-20 mA pulse DAQ](https://github.com/Prateek-elec/pulse-acquisition-controller-4-layer-pcb) |
 | **Battery and power** | [USB-C Li-ion charger](https://github.com/Prateek-elec/usb-c-lipo-charger-pcb) · [IP5310 power bank module](https://github.com/Prateek-elec/ip5310-power-bank-module) |
 | **ESP32 and robotics** | [PIXBIT handheld console](https://github.com/Prateek-elec/PIXBIT) · [ESP32-C3 battery dev board](https://github.com/Prateek-elec/esp-devboard-prateek) · [Gesture-controlled robot](https://github.com/Prateek-elec/hand-gesture-controlled-robot-espnow) · [Line and maze solver](https://github.com/Prateek-elec/line-maze-solver-bot-pcb) |
