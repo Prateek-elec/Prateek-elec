@@ -36,10 +36,6 @@ Tell me your idea or the problem you need solved. I design the circuit, choose t
 
 ### Selected work
 
-<a href="https://prateek-elec.github.io/will-it-hover/"><img src="https://raw.githubusercontent.com/Prateek-elec/will-it-hover/main/docs/assets/hero.webp" alt="Will It Hover: drones in 3D coming apart and going back together" width="100%"/></a>
-
-**New: [Will It Hover?](https://github.com/Prateek-elec/will-it-hover)** Pick drone parts in 3D and see if they will hover before you buy. Free, in your browser. **[Try it](https://prateek-elec.github.io/will-it-hover/#make)**
-
 <table>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/Prateek-elec/custom-flight-controller-pcb"><img src="https://raw.githubusercontent.com/Prateek-elec/custom-flight-controller-pcb/main/docs/banner.png" alt="STM32F405 Flight Controller"/></a><br/><b><a href="https://github.com/Prateek-elec/custom-flight-controller-pcb">STM32F405 Flight Controller</a></b><br/>Drone flight controller with IMU, barometer, OSD, blackbox and dual BECs (KiCad)</td>
@@ -47,11 +43,13 @@ Tell me your idea or the problem you need solved. I design the circuit, choose t
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/Prateek-elec/single-channel-bldc-esc"><img src="https://raw.githubusercontent.com/Prateek-elec/single-channel-bldc-esc/main/docs/banner.png" alt="Brushless Motor Controller (ESC)"/></a><br/><b><a href="https://github.com/Prateek-elec/single-channel-bldc-esc">Brushless Motor Controller (ESC)</a></b><br/>STM32G431 and DRV8300, 12 MOSFETs, 4 layers in 52.6 × 31 mm</td>
-<td width="50%" valign="top"><a href="https://github.com/Prateek-elec/ardupilot-log-doctor"><img src="https://raw.githubusercontent.com/Prateek-elec/ardupilot-log-doctor/main/docs/banner.png" alt="ArduPilot Log Doctor"/></a><br/><b><a href="https://github.com/Prateek-elec/ardupilot-log-doctor">ArduPilot Log Doctor</a></b><br/>Free Python tool that reads a drone flight log and explains what is wrong</td>
+<td width="50%" valign="top"><a href="https://github.com/Prateek-elec/zed-f9p-rtk-gps-module"><img src="https://raw.githubusercontent.com/Prateek-elec/zed-f9p-rtk-gps-module/main/docs/banner.png" alt="ZED-F9P RTK GPS Module"/></a><br/><b><a href="https://github.com/Prateek-elec/zed-f9p-rtk-gps-module">ZED-F9P RTK GPS Module</a></b><br/>60 mm round RTK GPS and compass board for drones, u-blox ZED-F9P (EasyEDA Pro)</td>
 </tr>
 </table>
 
 See also: **[17 client board layouts in PADS Professional](https://github.com/Prateek-elec/pads-professional-pcb-layouts)**
+
+Free drone tools I made: [ArduPilot Log Doctor](https://github.com/Prateek-elec/ardupilot-log-doctor) · [Will It Hover?](https://github.com/Prateek-elec/will-it-hover)
 
 <details>
 <summary><b>All projects by topic</b></summary>
