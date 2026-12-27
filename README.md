@@ -1,10 +1,10 @@
 <!-- Prateek Sarkar · GitHub profile README -->
 
-<img src="assets/profile-banner.png" alt="Prateek Sarkar: freelance PCB designer for drones, robotics and embedded products" width="100%"/>
+<img src="assets/profile-banner.png" alt="Prateek Sarkar: freelance electronics and PCB designer" width="100%"/>
 
-### I design PCBs for drones, robots and embedded products
+### Freelance electronics and PCB designer
 
-Tell me your idea or the problem you need solved. I design the circuit, choose the parts, lay out the board and prepare the files your manufacturer needs. I'm a freelance PCB designer based in India and available for remote work worldwide.
+Tell me your idea or the problem you need solved. I design the circuit, choose the parts, lay out the board and prepare the files your manufacturer needs. My focus is drones, robotics and embedded products. I'm based in India and work remotely worldwide.
 
 [![Email](https://img.shields.io/badge/Email-prateeksarkar07%40gmail.com-0E7490?style=flat-square&logo=gmail&logoColor=white)](mailto:prateeksarkar07@gmail.com?subject=PCB%20project)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Prateek%20Sarkar-0A66C2?style=flat-square)](https://www.linkedin.com/in/prateek-sarkar-0b3bb62ba/)
@@ -20,19 +20,17 @@ Tell me your idea or the problem you need solved. I design the circuit, choose t
 </table>
 </div>
 
-### What I can do for you
+### Services
 
 | | |
 |---|---|
-| **Idea to PCB** | Circuit design, part selection, schematic and layout |
+| **Electronics design** | From your idea to a circuit, part list and schematic |
 | **PCB layout** | 2 to 14 layers: BGA, DDR2, high-current and mixed-signal boards |
 | **Drone electronics** | Flight controllers, ESCs, RTK GPS, CAN and radio receivers |
 | **Design review** | Schematic, layout and manufacturability checks before you order |
 | **Production files** | Gerbers, drill, BOM and pick-and-place for JLCPCB, PCBWay and others |
 
 **Tools:** KiCad · Altium · PADS Professional · EasyEDA Pro · STM32 · ESP32 · ArduPilot · Python · MATLAB
-
-**Your design stays private.** I'm happy to sign an NDA. The 17 client boards in my PADS collection are published with their owners' permission, and the FPGA board shows layout images only.
 
 ### Selected work
 
@@ -65,6 +63,15 @@ Free drone tools I made: [ArduPilot Log Doctor](https://github.com/Prateek-elec/
 | **Engineering tools** | [PCBly PCB calculator](https://github.com/Prateek-elec/pcbly-toolkit) · [MATLAB ECE simulations](https://github.com/Prateek-elec/matlab-ece-simulations) |
 
 </details>
+
+### How a project works
+
+1. **You tell me the idea or problem.** A few lines are enough.
+2. **We agree on the scope.** Features, board size, budget, deadline and what I will deliver.
+3. **I design and you review.** You see the schematic before I start the layout, and the layout before the final files.
+4. **You get the files.** Design source, Gerbers, BOM and pick-and-place.
+
+**Your design stays private.** I'm happy to sign an NDA. The 17 client boards in my PADS collection are published with their owners' permission, and the FPGA board shows layout images only.
 
 ### Experience
 
